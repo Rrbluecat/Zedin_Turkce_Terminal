@@ -3,7 +3,7 @@
     "nano": {
       "version": "8.0",
       "description": "Zedin Terminal Test Paketi (Nano Editor)",
-      "url": "https://raw.githubusercontent.com/KULLANICI_ADIN/REPO_ADIN/main/packages/nano.deb",
+      "url": "https://raw.githubusercontent.com/Rrbluecat/Zedin_Turkce_Terminal/main/packages/nano.deb",
       "sha256": "85ed0546dd1801c78c4d8372ae02ae03b7e477e0972be1703daf819e99ffce39  nano_9.1_aarch64.deb"
     }
   }
