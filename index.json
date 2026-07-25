@@ -1,11 +1,2407 @@
 {
-  "packages": {
+    "abseil-cpp": {
+        "version": "20250814.1",
+        "file": "abseil-cpp_20250814.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/abseil-cpp_20250814.1_aarch64.deb"
+    },
+    "adwaita-icon-theme-legacy": {
+        "version": "46.2-1",
+        "file": "adwaita-icon-theme-legacy_46.2-1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/adwaita-icon-theme-legacy_46.2-1_all.deb"
+    },
+    "adwaita-icon-theme": {
+        "version": "50.0",
+        "file": "adwaita-icon-theme_50.0_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/adwaita-icon-theme_50.0_all.deb"
+    },
+    "aichat": {
+        "version": "0.30.0-1",
+        "file": "aichat_0.30.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/aichat_0.30.0-1_aarch64.deb"
+    },
+    "alsa-lib": {
+        "version": "1.2.16.1",
+        "file": "alsa-lib_1.2.16.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/alsa-lib_1.2.16.1_aarch64.deb"
+    },
+    "alsa-plugins": {
+        "version": "1.2.12-1",
+        "file": "alsa-plugins_1.2.12-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/alsa-plugins_1.2.12-1_aarch64.deb"
+    },
+    "android-tools": {
+        "version": "35.0.2-7",
+        "file": "android-tools_35.0.2-7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/android-tools_35.0.2-7_aarch64.deb"
+    },
+    "apache-orc": {
+        "version": "2.3.0-1",
+        "file": "apache-orc_2.3.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/apache-orc_2.3.0-1_aarch64.deb"
+    },
+    "apache2": {
+        "version": "1%3a2.4.68",
+        "file": "apache2_1%3a2.4.68_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/apache2_1%3a2.4.68_aarch64.deb"
+    },
+    "apr-util": {
+        "version": "1.6.3-3",
+        "file": "apr-util_1.6.3-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/apr-util_1.6.3-3_aarch64.deb"
+    },
+    "apr": {
+        "version": "1.7.6-2",
+        "file": "apr_1.7.6-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/apr_1.7.6-2_aarch64.deb"
+    },
+    "apt": {
+        "version": "3.1.15",
+        "file": "apt_3.1.15_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/apt_3.1.15_aarch64.deb"
+    },
+    "argp": {
+        "version": "1.5.0-1",
+        "file": "argp_1.5.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/argp_1.5.0-1_aarch64.deb"
+    },
+    "at-spi2-core": {
+        "version": "2.60.4",
+        "file": "at-spi2-core_2.60.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/at-spi2-core_2.60.4_aarch64.deb"
+    },
+    "at": {
+        "version": "3.2.5-2",
+        "file": "at_3.2.5-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/at_3.2.5-2_aarch64.deb"
+    },
+    "aterm": {
+        "version": "1.0.1-34",
+        "file": "aterm_1.0.1-34_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/aterm_1.0.1-34_aarch64.deb"
+    },
+    "autoconf": {
+        "version": "2.73",
+        "file": "autoconf_2.73_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/autoconf_2.73_all.deb"
+    },
+    "automake": {
+        "version": "1.18.1",
+        "file": "automake_1.18.1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/automake_1.18.1_all.deb"
+    },
+    "avrdude": {
+        "version": "8.1",
+        "file": "avrdude_8.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/avrdude_8.1_aarch64.deb"
+    },
+    "bash": {
+        "version": "5.3.9",
+        "file": "bash_5.3.9_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/bash_5.3.9_aarch64.deb"
+    },
+    "bc": {
+        "version": "1.08.2-1",
+        "file": "bc_1.08.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/bc_1.08.2-1_aarch64.deb"
+    },
+    "binutils": {
+        "version": "2.46.0-3",
+        "file": "binutils_2.46.0-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/binutils_2.46.0-3_aarch64.deb"
+    },
+    "bison": {
+        "version": "3.8.2-4",
+        "file": "bison_3.8.2-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/bison_3.8.2-4_aarch64.deb"
+    },
+    "brotli": {
+        "version": "1.2.0",
+        "file": "brotli_1.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/brotli_1.2.0_aarch64.deb"
+    },
+    "build-essential": {
+        "version": "4.1",
+        "file": "build-essential_4.1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/build-essential_4.1_all.deb"
+    },
+    "bzip2": {
+        "version": "1.0.8-8",
+        "file": "bzip2_1.0.8-8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/bzip2_1.0.8-8_aarch64.deb"
+    },
+    "c-ares": {
+        "version": "1.34.6",
+        "file": "c-ares_1.34.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/c-ares_1.34.6_aarch64.deb"
+    },
+    "ca-certificates-java": {
+        "version": "1%3a2026.05.14",
+        "file": "ca-certificates-java_1%3a2026.05.14_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ca-certificates-java_1%3a2026.05.14_all.deb"
+    },
+    "ca-certificates": {
+        "version": "1%3a2026.05.14",
+        "file": "ca-certificates_1%3a2026.05.14_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ca-certificates_1%3a2026.05.14_all.deb"
+    },
+    "clang": {
+        "version": "21.1.8-2",
+        "file": "clang_21.1.8-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/clang_21.1.8-2_aarch64.deb"
+    },
+    "cloudflared": {
+        "version": "2026.6.1",
+        "file": "cloudflared_2026.6.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/cloudflared_2026.6.1_aarch64.deb"
+    },
+    "cmake": {
+        "version": "4.3.4",
+        "file": "cmake_4.3.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/cmake_4.3.4_aarch64.deb"
+    },
+    "command-not-found": {
+        "version": "3.4.1-15",
+        "file": "command-not-found_3.4.1-15_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/command-not-found_3.4.1-15_aarch64.deb"
+    },
+    "coreutils": {
+        "version": "9.11-1",
+        "file": "coreutils_9.11-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/coreutils_9.11-1_aarch64.deb"
+    },
+    "curl": {
+        "version": "8.21.0",
+        "file": "curl_8.21.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/curl_8.21.0_aarch64.deb"
+    },
+    "dash": {
+        "version": "0.5.12-2",
+        "file": "dash_0.5.12-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/dash_0.5.12-2_aarch64.deb"
+    },
+    "dbus": {
+        "version": "1.16.2-3",
+        "file": "dbus_1.16.2-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/dbus_1.16.2-3_aarch64.deb"
+    },
+    "debianutils": {
+        "version": "5.23.2-1",
+        "file": "debianutils_5.23.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/debianutils_5.23.2-1_aarch64.deb"
+    },
+    "desktop-file-utils": {
+        "version": "0.28-3",
+        "file": "desktop-file-utils_0.28-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/desktop-file-utils_0.28-3_aarch64.deb"
+    },
+    "diffutils": {
+        "version": "3.12-2",
+        "file": "diffutils_3.12-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/diffutils_3.12-2_aarch64.deb"
+    },
+    "dos2unix": {
+        "version": "7.5.6",
+        "file": "dos2unix_7.5.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/dos2unix_7.5.6_aarch64.deb"
+    },
+    "dpkg": {
+        "version": "1.22.6-5",
+        "file": "dpkg_1.22.6-5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/dpkg_1.22.6-5_aarch64.deb"
+    },
+    "dtc": {
+        "version": "1.8.1",
+        "file": "dtc_1.8.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/dtc_1.8.1_aarch64.deb"
+    },
+    "ed": {
+        "version": "1.22.5",
+        "file": "ed_1.22.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ed_1.22.5_aarch64.deb"
+    },
+    "entr": {
+        "version": "5.8",
+        "file": "entr_5.8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/entr_5.8_aarch64.deb"
+    },
+    "fastfetch": {
+        "version": "2.65.1",
+        "file": "fastfetch_2.65.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fastfetch_2.65.1_aarch64.deb"
+    },
+    "feh": {
+        "version": "3.12.2",
+        "file": "feh_3.12.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/feh_3.12.2_aarch64.deb"
+    },
+    "ffmpeg": {
+        "version": "8.1.2",
+        "file": "ffmpeg_8.1.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ffmpeg_8.1.2_aarch64.deb"
+    },
+    "fftw": {
+        "version": "3.3.11",
+        "file": "fftw_3.3.11_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fftw_3.3.11_aarch64.deb"
+    },
+    "file": {
+        "version": "5.48-1",
+        "file": "file_5.48-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/file_5.48-1_aarch64.deb"
+    },
+    "findutils": {
+        "version": "4.10.0-1",
+        "file": "findutils_4.10.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/findutils_4.10.0-1_aarch64.deb"
+    },
+    "flex": {
+        "version": "2.6.4-4",
+        "file": "flex_2.6.4-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/flex_2.6.4-4_aarch64.deb"
+    },
+    "fluidsynth": {
+        "version": "2.5.5",
+        "file": "fluidsynth_2.5.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fluidsynth_2.5.5_aarch64.deb"
+    },
+    "fluxbox": {
+        "version": "1.3.7-38",
+        "file": "fluxbox_1.3.7-38_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fluxbox_1.3.7-38_aarch64.deb"
+    },
+    "fmt": {
+        "version": "1%3a11.2.0",
+        "file": "fmt_1%3a11.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fmt_1%3a11.2.0_aarch64.deb"
+    },
+    "fontconfig-utils": {
+        "version": "2.18.1",
+        "file": "fontconfig-utils_2.18.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fontconfig-utils_2.18.1_aarch64.deb"
+    },
+    "fontconfig": {
+        "version": "2.18.1",
+        "file": "fontconfig_2.18.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fontconfig_2.18.1_aarch64.deb"
+    },
+    "freetype": {
+        "version": "2.14.3",
+        "file": "freetype_2.14.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/freetype_2.14.3_aarch64.deb"
+    },
+    "fribidi": {
+        "version": "1.0.16-1",
+        "file": "fribidi_1.0.16-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/fribidi_1.0.16-1_aarch64.deb"
+    },
+    "game-music-emu": {
+        "version": "0.6.5",
+        "file": "game-music-emu_0.6.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/game-music-emu_0.6.5_aarch64.deb"
+    },
+    "gawk": {
+        "version": "5.3.2",
+        "file": "gawk_5.3.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gawk_5.3.2_aarch64.deb"
+    },
+    "gdbm": {
+        "version": "1.26-1",
+        "file": "gdbm_1.26-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gdbm_1.26-1_aarch64.deb"
+    },
+    "gdk-pixbuf": {
+        "version": "2.44.6",
+        "file": "gdk-pixbuf_2.44.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gdk-pixbuf_2.44.6_aarch64.deb"
+    },
+    "gforth": {
+        "version": "0.7.3-3",
+        "file": "gforth_0.7.3-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gforth_0.7.3-3_aarch64.deb"
+    },
+    "giflib": {
+        "version": "5.2.2-2",
+        "file": "giflib_5.2.2-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/giflib_5.2.2-2_aarch64.deb"
+    },
+    "git": {
+        "version": "2.54.0",
+        "file": "git_2.54.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/git_2.54.0_aarch64.deb"
+    },
+    "glib": {
+        "version": "2.88.1",
+        "file": "glib_2.88.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/glib_2.88.1_aarch64.deb"
+    },
+    "glslang": {
+        "version": "16.3.0",
+        "file": "glslang_16.3.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/glslang_16.3.0_aarch64.deb"
+    },
+    "gnupg": {
+        "version": "2.5.17",
+        "file": "gnupg_2.5.17_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gnupg_2.5.17_aarch64.deb"
+    },
+    "golang": {
+        "version": "3%3a1.26.4",
+        "file": "golang_3%3a1.26.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/golang_3%3a1.26.4_aarch64.deb"
+    },
+    "gperf": {
+        "version": "3.3-1",
+        "file": "gperf_3.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gperf_3.3-1_aarch64.deb"
+    },
+    "gpgv": {
+        "version": "2.5.17",
+        "file": "gpgv_2.5.17_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gpgv_2.5.17_aarch64.deb"
+    },
+    "graphene": {
+        "version": "1.10.8-3",
+        "file": "graphene_1.10.8-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/graphene_1.10.8-3_aarch64.deb"
+    },
+    "grep": {
+        "version": "3.12-3",
+        "file": "grep_3.12-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/grep_3.12-3_aarch64.deb"
+    },
+    "gst-plugins-base": {
+        "version": "1.28.4",
+        "file": "gst-plugins-base_1.28.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gst-plugins-base_1.28.4_aarch64.deb"
+    },
+    "gstreamer": {
+        "version": "1.28.4",
+        "file": "gstreamer_1.28.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gstreamer_1.28.4_aarch64.deb"
+    },
+    "gtk-update-icon-cache": {
+        "version": "3.24.52",
+        "file": "gtk-update-icon-cache_3.24.52_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gtk-update-icon-cache_3.24.52_aarch64.deb"
+    },
+    "gtk3": {
+        "version": "3.24.52",
+        "file": "gtk3_3.24.52_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gtk3_3.24.52_aarch64.deb"
+    },
+    "gzip": {
+        "version": "1.14-2",
+        "file": "gzip_1.14-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/gzip_1.14-2_aarch64.deb"
+    },
+    "harfbuzz": {
+        "version": "14.2.1",
+        "file": "harfbuzz_14.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/harfbuzz_14.2.1_aarch64.deb"
+    },
+    "hicolor-icon-theme": {
+        "version": "0.18",
+        "file": "hicolor-icon-theme_0.18_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/hicolor-icon-theme_0.18_all.deb"
+    },
+    "hwdata": {
+        "version": "0.408",
+        "file": "hwdata_0.408_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/hwdata_0.408_aarch64.deb"
+    },
+    "imlib2": {
+        "version": "1.12.6",
+        "file": "imlib2_1.12.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/imlib2_1.12.6_aarch64.deb"
+    },
+    "inetutils": {
+        "version": "2.7",
+        "file": "inetutils_2.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/inetutils_2.7_aarch64.deb"
+    },
+    "jack2": {
+        "version": "1.9.22-2",
+        "file": "jack2_1.9.22-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/jack2_1.9.22-2_aarch64.deb"
+    },
+    "json-c": {
+        "version": "0.18-2",
+        "file": "json-c_0.18-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/json-c_0.18-2_aarch64.deb"
+    },
+    "jsoncpp": {
+        "version": "1.9.8",
+        "file": "jsoncpp_1.9.8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/jsoncpp_1.9.8_aarch64.deb"
+    },
+    "krb5": {
+        "version": "1.22.2",
+        "file": "krb5_1.22.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/krb5_1.22.2_aarch64.deb"
+    },
+    "ldns": {
+        "version": "1.8.4-1",
+        "file": "ldns_1.8.4-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ldns_1.8.4-1_aarch64.deb"
+    },
+    "less": {
+        "version": "704",
+        "file": "less_704_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/less_704_aarch64.deb"
+    },
+    "libandroid-complex-math": {
+        "version": "0.3-1",
+        "file": "libandroid-complex-math_0.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-complex-math_0.3-1_aarch64.deb"
+    },
+    "libandroid-execinfo": {
+        "version": "0.1-3",
+        "file": "libandroid-execinfo_0.1-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-execinfo_0.1-3_aarch64.deb"
+    },
+    "libandroid-glob": {
+        "version": "0.7-1",
+        "file": "libandroid-glob_0.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-glob_0.7-1_aarch64.deb"
+    },
+    "libandroid-posix-semaphore-static": {
+        "version": "0.1-4",
+        "file": "libandroid-posix-semaphore-static_0.1-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-posix-semaphore-static_0.1-4_aarch64.deb"
+    },
+    "libandroid-posix-semaphore": {
+        "version": "0.1-4",
+        "file": "libandroid-posix-semaphore_0.1-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-posix-semaphore_0.1-4_aarch64.deb"
+    },
+    "libandroid-selinux": {
+        "version": "14.0.0.11-1",
+        "file": "libandroid-selinux_14.0.0.11-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-selinux_14.0.0.11-1_aarch64.deb"
+    },
+    "libandroid-shmem": {
+        "version": "0.7",
+        "file": "libandroid-shmem_0.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-shmem_0.7_aarch64.deb"
+    },
+    "libandroid-spawn": {
+        "version": "0.4-1",
+        "file": "libandroid-spawn_0.4-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-spawn_0.4-1_aarch64.deb"
+    },
+    "libandroid-stub": {
+        "version": "29-1",
+        "file": "libandroid-stub_29-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-stub_29-1_aarch64.deb"
+    },
+    "libandroid-support": {
+        "version": "28",
+        "file": "libandroid-support_28_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-support_28_aarch64.deb"
+    },
+    "libandroid-sysv-semaphore": {
+        "version": "0.1-1",
+        "file": "libandroid-sysv-semaphore_0.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-sysv-semaphore_0.1-1_aarch64.deb"
+    },
+    "libandroid-utimes": {
+        "version": "0.5-1",
+        "file": "libandroid-utimes_0.5-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libandroid-utimes_0.5-1_aarch64.deb"
+    },
+    "libaom": {
+        "version": "3.14.1",
+        "file": "libaom_3.14.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libaom_3.14.1_aarch64.deb"
+    },
+    "libarchive": {
+        "version": "3.8.8",
+        "file": "libarchive_3.8.8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libarchive_3.8.8_aarch64.deb"
+    },
+    "libarrow-cpp": {
+        "version": "24.0.0",
+        "file": "libarrow-cpp_24.0.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libarrow-cpp_24.0.0_aarch64.deb"
+    },
+    "libass": {
+        "version": "0.17.5",
+        "file": "libass_0.17.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libass_0.17.5_aarch64.deb"
+    },
+    "libassuan": {
+        "version": "3.0.2-1",
+        "file": "libassuan_3.0.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libassuan_3.0.2-1_aarch64.deb"
+    },
+    "libavif": {
+        "version": "1.4.2",
+        "file": "libavif_1.4.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libavif_1.4.2_aarch64.deb"
+    },
+    "libbluray": {
+        "version": "1.4.1",
+        "file": "libbluray_1.4.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libbluray_1.4.1_aarch64.deb"
+    },
+    "libbs2b": {
+        "version": "3.1.0-2",
+        "file": "libbs2b_3.1.0-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libbs2b_3.1.0-2_aarch64.deb"
+    },
+    "libbz2": {
+        "version": "1.0.8-8",
+        "file": "libbz2_1.0.8-8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libbz2_1.0.8-8_aarch64.deb"
+    },
+    "libc++": {
+        "version": "29",
+        "file": "libc++_29_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libc++_29_aarch64.deb"
+    },
+    "libcairo": {
+        "version": "1.18.4-2",
+        "file": "libcairo_1.18.4-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libcairo_1.18.4-2_aarch64.deb"
+    },
+    "libcap-ng": {
+        "version": "2%3a0.9.3",
+        "file": "libcap-ng_2%3a0.9.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libcap-ng_2%3a0.9.3_aarch64.deb"
+    },
+    "libcompiler-rt": {
+        "version": "21.1.8-2",
+        "file": "libcompiler-rt_21.1.8-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libcompiler-rt_21.1.8-2_aarch64.deb"
+    },
+    "libcrypt": {
+        "version": "0.2-6",
+        "file": "libcrypt_0.2-6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libcrypt_0.2-6_aarch64.deb"
+    },
+    "libcurl": {
+        "version": "8.21.0",
+        "file": "libcurl_8.21.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libcurl_8.21.0_aarch64.deb"
+    },
+    "libdav1d": {
+        "version": "1.5.3",
+        "file": "libdav1d_1.5.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libdav1d_1.5.3_aarch64.deb"
+    },
+    "libdb": {
+        "version": "18.1.40-5",
+        "file": "libdb_18.1.40-5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libdb_18.1.40-5_aarch64.deb"
+    },
+    "libde265": {
+        "version": "1.1.1",
+        "file": "libde265_1.1.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libde265_1.1.1_aarch64.deb"
+    },
+    "libdecor": {
+        "version": "0.2.5",
+        "file": "libdecor_0.2.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libdecor_0.2.5_aarch64.deb"
+    },
+    "libdrm": {
+        "version": "2.4.134",
+        "file": "libdrm_2.4.134_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libdrm_2.4.134_aarch64.deb"
+    },
+    "libdw": {
+        "version": "0.193-1",
+        "file": "libdw_0.193-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libdw_0.193-1_aarch64.deb"
+    },
+    "libedit": {
+        "version": "20240517-3.1-1",
+        "file": "libedit_20240517-3.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libedit_20240517-3.1-1_aarch64.deb"
+    },
+    "libelf": {
+        "version": "0.193-1",
+        "file": "libelf_0.193-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libelf_0.193-1_aarch64.deb"
+    },
+    "libepoxy": {
+        "version": "1.5.10-3",
+        "file": "libepoxy_1.5.10-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libepoxy_1.5.10-3_aarch64.deb"
+    },
+    "libevent": {
+        "version": "2.1.12-3",
+        "file": "libevent_2.1.12-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libevent_2.1.12-3_aarch64.deb"
+    },
+    "libexif": {
+        "version": "0.6.26",
+        "file": "libexif_0.6.26_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libexif_0.6.26_aarch64.deb"
+    },
+    "libexpat": {
+        "version": "2.8.1",
+        "file": "libexpat_2.8.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libexpat_2.8.1_aarch64.deb"
+    },
+    "libffi": {
+        "version": "3.5.2",
+        "file": "libffi_3.5.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libffi_3.5.2_aarch64.deb"
+    },
+    "libflac": {
+        "version": "1.5.0-1",
+        "file": "libflac_1.5.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libflac_1.5.0-1_aarch64.deb"
+    },
+    "libfontenc": {
+        "version": "1.1.9",
+        "file": "libfontenc_1.1.9_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libfontenc_1.1.9_aarch64.deb"
+    },
+    "libgcrypt": {
+        "version": "1.11.2-1",
+        "file": "libgcrypt_1.11.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libgcrypt_1.11.2-1_aarch64.deb"
+    },
+    "libglvnd": {
+        "version": "1.7.0-1",
+        "file": "libglvnd_1.7.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libglvnd_1.7.0-1_aarch64.deb"
+    },
+    "libgmp": {
+        "version": "6.3.0-2",
+        "file": "libgmp_6.3.0-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libgmp_6.3.0-2_aarch64.deb"
+    },
+    "libgnutls": {
+        "version": "3.8.13",
+        "file": "libgnutls_3.8.13_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libgnutls_3.8.13_aarch64.deb"
+    },
+    "libgpg-error": {
+        "version": "1.58",
+        "file": "libgpg-error_1.58_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libgpg-error_1.58_aarch64.deb"
+    },
+    "libgraphite": {
+        "version": "1.3.15",
+        "file": "libgraphite_1.3.15_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libgraphite_1.3.15_aarch64.deb"
+    },
+    "libheif": {
+        "version": "1.23.0",
+        "file": "libheif_1.23.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libheif_1.23.0_aarch64.deb"
+    },
+    "libice": {
+        "version": "1.1.2-1",
+        "file": "libice_1.1.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libice_1.1.2-1_aarch64.deb"
+    },
+    "libiconv": {
+        "version": "1.18-1",
+        "file": "libiconv_1.18-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libiconv_1.18-1_aarch64.deb"
+    },
+    "libicu": {
+        "version": "78.3",
+        "file": "libicu_78.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libicu_78.3_aarch64.deb"
+    },
+    "libid3tag": {
+        "version": "0.16.4",
+        "file": "libid3tag_0.16.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libid3tag_0.16.4_aarch64.deb"
+    },
+    "libidn2": {
+        "version": "2.3.8-1",
+        "file": "libidn2_2.3.8-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libidn2_2.3.8-1_aarch64.deb"
+    },
+    "libimagequant": {
+        "version": "4.4.1",
+        "file": "libimagequant_4.4.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libimagequant_4.4.1_aarch64.deb"
+    },
+    "libjpeg-turbo-progs": {
+        "version": "3.1.4.1",
+        "file": "libjpeg-turbo-progs_3.1.4.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libjpeg-turbo-progs_3.1.4.1_aarch64.deb"
+    },
+    "libjpeg-turbo-static": {
+        "version": "3.1.4.1",
+        "file": "libjpeg-turbo-static_3.1.4.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libjpeg-turbo-static_3.1.4.1_aarch64.deb"
+    },
+    "libjpeg-turbo": {
+        "version": "3.1.4.1",
+        "file": "libjpeg-turbo_3.1.4.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libjpeg-turbo_3.1.4.1_aarch64.deb"
+    },
+    "libjxl": {
+        "version": "0.11.2-1",
+        "file": "libjxl_0.11.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libjxl_0.11.2-1_aarch64.deb"
+    },
+    "libksba": {
+        "version": "1.8.0",
+        "file": "libksba_1.8.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libksba_1.8.0_aarch64.deb"
+    },
+    "libllvm": {
+        "version": "21.1.8-2",
+        "file": "libllvm_21.1.8-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libllvm_21.1.8-2_aarch64.deb"
+    },
+    "libltdl": {
+        "version": "2.5.4-2",
+        "file": "libltdl_2.5.4-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libltdl_2.5.4-2_aarch64.deb"
+    },
+    "liblz4": {
+        "version": "1.10.0-1",
+        "file": "liblz4_1.10.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/liblz4_1.10.0-1_aarch64.deb"
+    },
+    "liblzma": {
+        "version": "5.8.3",
+        "file": "liblzma_5.8.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/liblzma_5.8.3_aarch64.deb"
+    },
+    "liblzo": {
+        "version": "2.10-5",
+        "file": "liblzo_2.10-5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/liblzo_2.10-5_aarch64.deb"
+    },
+    "libmd": {
+        "version": "1.1.0-1",
+        "file": "libmd_1.1.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmd_1.1.0-1_aarch64.deb"
+    },
+    "libmodplug": {
+        "version": "0.8.9.1.r461-1",
+        "file": "libmodplug_0.8.9.1.r461-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmodplug_0.8.9.1.r461-1_aarch64.deb"
+    },
+    "libmp3lame": {
+        "version": "3.100-7",
+        "file": "libmp3lame_3.100-7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmp3lame_3.100-7_aarch64.deb"
+    },
+    "libmpfr": {
+        "version": "4.2.1-1",
+        "file": "libmpfr_4.2.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmpfr_4.2.1-1_aarch64.deb"
+    },
+    "libmpg123": {
+        "version": "1.33.3",
+        "file": "libmpg123_1.33.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmpg123_1.33.3_aarch64.deb"
+    },
+    "libmsgpack": {
+        "version": "7.0.1",
+        "file": "libmsgpack_7.0.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmsgpack_7.0.1_aarch64.deb"
+    },
+    "libmysofa": {
+        "version": "1.3.4-1",
+        "file": "libmysofa_1.3.4-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libmysofa_1.3.4-1_aarch64.deb"
+    },
+    "libnettle": {
+        "version": "4.0+really3.10.2",
+        "file": "libnettle_4.0+really3.10.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libnettle_4.0+really3.10.2_aarch64.deb"
+    },
+    "libnfs": {
+        "version": "6.0.2-2",
+        "file": "libnfs_6.0.2-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libnfs_6.0.2-2_aarch64.deb"
+    },
+    "libnghttp2": {
+        "version": "1.69.0",
+        "file": "libnghttp2_1.69.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libnghttp2_1.69.0_aarch64.deb"
+    },
+    "libnghttp3": {
+        "version": "1.16.0",
+        "file": "libnghttp3_1.16.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libnghttp3_1.16.0_aarch64.deb"
+    },
+    "libngtcp2": {
+        "version": "1.23.0",
+        "file": "libngtcp2_1.23.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libngtcp2_1.23.0_aarch64.deb"
+    },
+    "libnpth": {
+        "version": "1.6-3",
+        "file": "libnpth_1.6-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libnpth_1.6-3_aarch64.deb"
+    },
+    "libogg": {
+        "version": "1.3.6-1",
+        "file": "libogg_1.3.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libogg_1.3.6-1_aarch64.deb"
+    },
+    "libopenblas": {
+        "version": "0.3.33",
+        "file": "libopenblas_0.3.33_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libopenblas_0.3.33_aarch64.deb"
+    },
+    "libopencore-amr": {
+        "version": "0.1.6-1",
+        "file": "libopencore-amr_0.1.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libopencore-amr_0.1.6-1_aarch64.deb"
+    },
+    "libopenmpt": {
+        "version": "0.8.7",
+        "file": "libopenmpt_0.8.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libopenmpt_0.8.7_aarch64.deb"
+    },
+    "libopus": {
+        "version": "1.6.1",
+        "file": "libopus_1.6.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libopus_1.6.1_aarch64.deb"
+    },
+    "liborc": {
+        "version": "0.4.42",
+        "file": "liborc_0.4.42_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/liborc_0.4.42_aarch64.deb"
+    },
+    "libpixman": {
+        "version": "0.46.4-1",
+        "file": "libpixman_0.46.4-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libpixman_0.46.4-1_aarch64.deb"
+    },
+    "libplacebo": {
+        "version": "7.360.1",
+        "file": "libplacebo_7.360.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libplacebo_7.360.1_aarch64.deb"
+    },
+    "libpng-static": {
+        "version": "1.6.58",
+        "file": "libpng-static_1.6.58_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libpng-static_1.6.58_aarch64.deb"
+    },
+    "libpng": {
+        "version": "1.6.58",
+        "file": "libpng_1.6.58_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libpng_1.6.58_aarch64.deb"
+    },
+    "libprotobuf": {
+        "version": "2%3a33.1-1",
+        "file": "libprotobuf_2%3a33.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libprotobuf_2%3a33.1-1_aarch64.deb"
+    },
+    "libraqm": {
+        "version": "0.10.5",
+        "file": "libraqm_0.10.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libraqm_0.10.5_aarch64.deb"
+    },
+    "librav1e": {
+        "version": "0.8.1",
+        "file": "librav1e_0.8.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/librav1e_0.8.1_aarch64.deb"
+    },
+    "libre2": {
+        "version": "2025-11-05-1",
+        "file": "libre2_2025-11-05-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libre2_2025-11-05-1_aarch64.deb"
+    },
+    "libresolv-wrapper": {
+        "version": "1.1.7-6",
+        "file": "libresolv-wrapper_1.1.7-6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libresolv-wrapper_1.1.7-6_aarch64.deb"
+    },
+    "librsvg": {
+        "version": "2.62.3",
+        "file": "librsvg_2.62.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/librsvg_2.62.3_aarch64.deb"
+    },
+    "libsamplerate": {
+        "version": "0.2.2-4",
+        "file": "libsamplerate_0.2.2-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsamplerate_0.2.2-4_aarch64.deb"
+    },
+    "libsasl": {
+        "version": "2.1.28-2",
+        "file": "libsasl_2.1.28-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsasl_2.1.28-2_aarch64.deb"
+    },
+    "libslirp": {
+        "version": "4.8.0-2",
+        "file": "libslirp_4.8.0-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libslirp_4.8.0-2_aarch64.deb"
+    },
+    "libsm": {
+        "version": "1.2.6-1",
+        "file": "libsm_1.2.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsm_1.2.6-1_aarch64.deb"
+    },
+    "libsmartcols": {
+        "version": "2.42.1-2",
+        "file": "libsmartcols_2.42.1-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsmartcols_2.42.1-2_aarch64.deb"
+    },
+    "libsnappy": {
+        "version": "1.2.2-1",
+        "file": "libsnappy_1.2.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsnappy_1.2.2-1_aarch64.deb"
+    },
+    "libsndfile": {
+        "version": "1.2.2-2",
+        "file": "libsndfile_1.2.2-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsndfile_1.2.2-2_aarch64.deb"
+    },
+    "libsodium": {
+        "version": "1.0.22-1",
+        "file": "libsodium_1.0.22-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsodium_1.0.22-1_aarch64.deb"
+    },
+    "libsoxr": {
+        "version": "0.1.3-8",
+        "file": "libsoxr_0.1.3-8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsoxr_0.1.3-8_aarch64.deb"
+    },
+    "libspice-protocol": {
+        "version": "0.14.5",
+        "file": "libspice-protocol_0.14.5_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libspice-protocol_0.14.5_all.deb"
+    },
+    "libspice-server": {
+        "version": "0.16.0-1",
+        "file": "libspice-server_0.16.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libspice-server_0.16.0-1_aarch64.deb"
+    },
+    "libsqlite": {
+        "version": "3.53.2",
+        "file": "libsqlite_3.53.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsqlite_3.53.2_aarch64.deb"
+    },
+    "libsrt": {
+        "version": "1.5.5",
+        "file": "libsrt_1.5.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libsrt_1.5.5_aarch64.deb"
+    },
+    "libssh2": {
+        "version": "1.11.1-1",
+        "file": "libssh2_1.11.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libssh2_1.11.1-1_aarch64.deb"
+    },
+    "libssh": {
+        "version": "0.12.0-1",
+        "file": "libssh_0.12.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libssh_0.12.0-1_aarch64.deb"
+    },
+    "libtalloc": {
+        "version": "2.4.3",
+        "file": "libtalloc_2.4.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libtalloc_2.4.3_aarch64.deb"
+    },
+    "libtheora": {
+        "version": "1.2.0-1",
+        "file": "libtheora_1.2.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libtheora_1.2.0-1_aarch64.deb"
+    },
+    "libtiff": {
+        "version": "4.7.1",
+        "file": "libtiff_4.7.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libtiff_4.7.1_aarch64.deb"
+    },
+    "libtool": {
+        "version": "2.5.4-2",
+        "file": "libtool_2.5.4-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libtool_2.5.4-2_aarch64.deb"
+    },
+    "libudfread": {
+        "version": "1.2.0",
+        "file": "libudfread_1.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libudfread_1.2.0_aarch64.deb"
+    },
+    "libunbound": {
+        "version": "1.25.1",
+        "file": "libunbound_1.25.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libunbound_1.25.1_aarch64.deb"
+    },
+    "libunibilium": {
+        "version": "2.1.2-2",
+        "file": "libunibilium_2.1.2-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libunibilium_2.1.2-2_aarch64.deb"
+    },
+    "libunistring": {
+        "version": "1.3-1",
+        "file": "libunistring_1.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libunistring_1.3-1_aarch64.deb"
+    },
+    "libusb": {
+        "version": "1.0.30",
+        "file": "libusb_1.0.30_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libusb_1.0.30_aarch64.deb"
+    },
+    "libusbredir": {
+        "version": "0.13.0-1",
+        "file": "libusbredir_0.13.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libusbredir_0.13.0-1_aarch64.deb"
+    },
+    "libuuid": {
+        "version": "2.42.1-2",
+        "file": "libuuid_2.42.1-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libuuid_2.42.1-2_aarch64.deb"
+    },
+    "libuv": {
+        "version": "1.52.1",
+        "file": "libuv_1.52.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libuv_1.52.1_aarch64.deb"
+    },
+    "libv4l": {
+        "version": "1.24.1-2",
+        "file": "libv4l_1.24.1-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libv4l_1.24.1-2_aarch64.deb"
+    },
+    "libvidstab": {
+        "version": "1.1.1-3",
+        "file": "libvidstab_1.1.1-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvidstab_1.1.1-3_aarch64.deb"
+    },
+    "libvmaf": {
+        "version": "3.2.0",
+        "file": "libvmaf_3.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvmaf_3.2.0_aarch64.deb"
+    },
+    "libvo-amrwbenc": {
+        "version": "0.1.3-2",
+        "file": "libvo-amrwbenc_0.1.3-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvo-amrwbenc_0.1.3-2_aarch64.deb"
+    },
+    "libvorbis": {
+        "version": "1.3.7-4",
+        "file": "libvorbis_1.3.7-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvorbis_1.3.7-4_aarch64.deb"
+    },
+    "libvpx": {
+        "version": "1%3a1.16.0",
+        "file": "libvpx_1%3a1.16.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvpx_1%3a1.16.0_aarch64.deb"
+    },
+    "libvterm": {
+        "version": "1%3a0.3.3-2",
+        "file": "libvterm_1%3a0.3.3-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libvterm_1%3a0.3.3-2_aarch64.deb"
+    },
+    "libwayland": {
+        "version": "1.25.0",
+        "file": "libwayland_1.25.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libwayland_1.25.0_aarch64.deb"
+    },
+    "libwebp": {
+        "version": "1.6.0-1",
+        "file": "libwebp_1.6.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libwebp_1.6.0-1_aarch64.deb"
+    },
+    "libwebrtc-audio-processing": {
+        "version": "1.3-4",
+        "file": "libwebrtc-audio-processing_1.3-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libwebrtc-audio-processing_1.3-4_aarch64.deb"
+    },
+    "libx11": {
+        "version": "1.8.13",
+        "file": "libx11_1.8.13_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libx11_1.8.13_aarch64.deb"
+    },
+    "libx264": {
+        "version": "1%3a0.164.3191-1",
+        "file": "libx264_1%3a0.164.3191-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libx264_1%3a0.164.3191-1_aarch64.deb"
+    },
+    "libx265": {
+        "version": "4.2",
+        "file": "libx265_4.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libx265_4.2_aarch64.deb"
+    },
+    "libxau": {
+        "version": "1.0.12-2",
+        "file": "libxau_1.0.12-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxau_1.0.12-2_aarch64.deb"
+    },
+    "libxaw": {
+        "version": "1.0.16-1",
+        "file": "libxaw_1.0.16-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxaw_1.0.16-1_aarch64.deb"
+    },
+    "libxcb": {
+        "version": "1.17.0-1",
+        "file": "libxcb_1.17.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxcb_1.17.0-1_aarch64.deb"
+    },
+    "libxcomposite": {
+        "version": "0.4.7",
+        "file": "libxcomposite_0.4.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxcomposite_0.4.7_aarch64.deb"
+    },
+    "libxcursor": {
+        "version": "1.2.3-1",
+        "file": "libxcursor_1.2.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxcursor_1.2.3-1_aarch64.deb"
+    },
+    "libxdamage": {
+        "version": "1.1.7",
+        "file": "libxdamage_1.1.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxdamage_1.1.7_aarch64.deb"
+    },
+    "libxdmcp": {
+        "version": "1.1.5-2",
+        "file": "libxdmcp_1.1.5-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxdmcp_1.1.5-2_aarch64.deb"
+    },
+    "libxext": {
+        "version": "1.3.7",
+        "file": "libxext_1.3.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxext_1.3.7_aarch64.deb"
+    },
+    "libxfixes": {
+        "version": "6.0.2",
+        "file": "libxfixes_6.0.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxfixes_6.0.2_aarch64.deb"
+    },
+    "libxfont2": {
+        "version": "2.0.7-1",
+        "file": "libxfont2_2.0.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxfont2_2.0.7-1_aarch64.deb"
+    },
+    "libxft": {
+        "version": "2.3.9-1",
+        "file": "libxft_2.3.9-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxft_2.3.9-1_aarch64.deb"
+    },
+    "libxi": {
+        "version": "1.8.3",
+        "file": "libxi_1.8.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxi_1.8.3_aarch64.deb"
+    },
+    "libxinerama": {
+        "version": "1.1.6",
+        "file": "libxinerama_1.1.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxinerama_1.1.6_aarch64.deb"
+    },
+    "libxkbcommon": {
+        "version": "1.13.2",
+        "file": "libxkbcommon_1.13.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxkbcommon_1.13.2_aarch64.deb"
+    },
+    "libxkbfile": {
+        "version": "1.2.0",
+        "file": "libxkbfile_1.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxkbfile_1.2.0_aarch64.deb"
+    },
+    "libxml2": {
+        "version": "2.15.3",
+        "file": "libxml2_2.15.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxml2_2.15.3_aarch64.deb"
+    },
+    "libxmp": {
+        "version": "4.7.0",
+        "file": "libxmp_4.7.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxmp_4.7.0_aarch64.deb"
+    },
+    "libxmu": {
+        "version": "1.3.1",
+        "file": "libxmu_1.3.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxmu_1.3.1_aarch64.deb"
+    },
+    "libxpm": {
+        "version": "3.5.19",
+        "file": "libxpm_3.5.19_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxpm_3.5.19_aarch64.deb"
+    },
+    "libxrandr": {
+        "version": "1.5.5",
+        "file": "libxrandr_1.5.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxrandr_1.5.5_aarch64.deb"
+    },
+    "libxrender": {
+        "version": "0.9.12-1",
+        "file": "libxrender_0.9.12-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxrender_0.9.12-1_aarch64.deb"
+    },
+    "libxshmfence": {
+        "version": "1.3.3-1",
+        "file": "libxshmfence_1.3.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxshmfence_1.3.3-1_aarch64.deb"
+    },
+    "libxslt": {
+        "version": "1.1.45-1",
+        "file": "libxslt_1.1.45-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxslt_1.1.45-1_aarch64.deb"
+    },
+    "libxss": {
+        "version": "1.2.5",
+        "file": "libxss_1.2.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxss_1.2.5_aarch64.deb"
+    },
+    "libxt": {
+        "version": "1.3.1-1",
+        "file": "libxt_1.3.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxt_1.3.1-1_aarch64.deb"
+    },
+    "libxtst": {
+        "version": "1.2.5-1",
+        "file": "libxtst_1.2.5-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxtst_1.2.5-1_aarch64.deb"
+    },
+    "libxv": {
+        "version": "1.0.13-1",
+        "file": "libxv_1.0.13-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxv_1.0.13-1_aarch64.deb"
+    },
+    "libxxf86vm": {
+        "version": "1.1.7",
+        "file": "libxxf86vm_1.1.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libxxf86vm_1.1.7_aarch64.deb"
+    },
+    "libzimg": {
+        "version": "3.0.6",
+        "file": "libzimg_3.0.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libzimg_3.0.6_aarch64.deb"
+    },
+    "libzmq": {
+        "version": "4.3.5-2",
+        "file": "libzmq_4.3.5-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/libzmq_4.3.5-2_aarch64.deb"
+    },
+    "littlecms": {
+        "version": "2.19.1",
+        "file": "littlecms_2.19.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/littlecms_2.19.1_aarch64.deb"
+    },
+    "lld": {
+        "version": "21.1.8-2",
+        "file": "lld_21.1.8-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/lld_21.1.8-2_aarch64.deb"
+    },
+    "llvm": {
+        "version": "21.1.8-2",
+        "file": "llvm_21.1.8-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/llvm_21.1.8-2_aarch64.deb"
+    },
+    "lua51-lpeg": {
+        "version": "1.1.0-2-0",
+        "file": "lua51-lpeg_1.1.0-2-0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/lua51-lpeg_1.1.0-2-0_aarch64.deb"
+    },
+    "lua51": {
+        "version": "5.1.5-8",
+        "file": "lua51_5.1.5-8_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/lua51_5.1.5-8_aarch64.deb"
+    },
+    "luajit": {
+        "version": "1%3a2.1.1780076327+gb925b3e",
+        "file": "luajit_1%3a2.1.1780076327+gb925b3e_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/luajit_1%3a2.1.1780076327+gb925b3e_aarch64.deb"
+    },
+    "luv": {
+        "version": "1.52.1-0-0",
+        "file": "luv_1.52.1-0-0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/luv_1.52.1-0-0_aarch64.deb"
+    },
+    "m4": {
+        "version": "1.4.19-5",
+        "file": "m4_1.4.19-5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/m4_1.4.19-5_aarch64.deb"
+    },
+    "make": {
+        "version": "4.4.1-1",
+        "file": "make_4.4.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/make_4.4.1-1_aarch64.deb"
+    },
+    "mesa-vulkan-icd-swrast": {
+        "version": "26.0.6-1",
+        "file": "mesa-vulkan-icd-swrast_26.0.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/mesa-vulkan-icd-swrast_26.0.6-1_aarch64.deb"
+    },
+    "mesa": {
+        "version": "26.0.6-1",
+        "file": "mesa_26.0.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/mesa_26.0.6-1_aarch64.deb"
+    },
+    "micro": {
+        "version": "2.0.15-1",
+        "file": "micro_2.0.15-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/micro_2.0.15-1_aarch64.deb"
+    },
+    "mtdev": {
+        "version": "1.1.7",
+        "file": "mtdev_1.1.7_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/mtdev_1.1.7_aarch64.deb"
+    },
     "nano": {
-      "version": "8.0",
-      "description": "Zedin Terminal Test Paketi (Nano Editor)",
-      "url": "https://raw.githubusercontent.com/Rrbluecat/Zedin_Turkce_Terminal/main/packages/nano.deb",
-      "sha256": "85ed0546dd1801c78c4d8372ae02ae03b7e477e0972be1703daf819e99ffce39  nano_9.1_aarch64.deb"
-    }
-  }
+        "version": "9.1",
+        "file": "nano_9.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/nano_9.1_aarch64.deb"
+    },
+    "nasm": {
+        "version": "2.16.03-1",
+        "file": "nasm_2.16.03-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/nasm_2.16.03-1_aarch64.deb"
+    },
+    "ncdu": {
+        "version": "1.22-1",
+        "file": "ncdu_1.22-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ncdu_1.22-1_aarch64.deb"
+    },
+    "ncurses-ui-libs": {
+        "version": "6.6.20260307+really6.5.20250830",
+        "file": "ncurses-ui-libs_6.6.20260307+really6.5.20250830_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ncurses-ui-libs_6.6.20260307+really6.5.20250830_aarch64.deb"
+    },
+    "ncurses-utils": {
+        "version": "6.6.20260307+really6.5.20250830",
+        "file": "ncurses-utils_6.6.20260307+really6.5.20250830_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ncurses-utils_6.6.20260307+really6.5.20250830_aarch64.deb"
+    },
+    "ncurses": {
+        "version": "6.6.20260307+really6.5.20250830",
+        "file": "ncurses_6.6.20260307+really6.5.20250830_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ncurses_6.6.20260307+really6.5.20250830_aarch64.deb"
+    },
+    "ndk-sysroot": {
+        "version": "29-2",
+        "file": "ndk-sysroot_29-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ndk-sysroot_29-2_aarch64.deb"
+    },
+    "neovim": {
+        "version": "0.12.3-1",
+        "file": "neovim_0.12.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/neovim_0.12.3-1_aarch64.deb"
+    },
+    "net-tools": {
+        "version": "2.10.0-1",
+        "file": "net-tools_2.10.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/net-tools_2.10.0-1_aarch64.deb"
+    },
+    "nim": {
+        "version": "2.2.6",
+        "file": "nim_2.2.6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/nim_2.2.6_aarch64.deb"
+    },
+    "ninja": {
+        "version": "1.13.2",
+        "file": "ninja_1.13.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ninja_1.13.2_aarch64.deb"
+    },
+    "nodejs": {
+        "version": "26.3.1",
+        "file": "nodejs_26.3.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/nodejs_26.3.1_aarch64.deb"
+    },
+    "npm": {
+        "version": "11.17.0",
+        "file": "npm_11.17.0_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/npm_11.17.0_all.deb"
+    },
+    "ocl-icd": {
+        "version": "2.3.5",
+        "file": "ocl-icd_2.3.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ocl-icd_2.3.5_aarch64.deb"
+    },
+    "ollama": {
+        "version": "0.30.10",
+        "file": "ollama_0.30.10_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ollama_0.30.10_aarch64.deb"
+    },
+    "opengl": {
+        "version": "4.5",
+        "file": "opengl_4.5_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/opengl_4.5_all.deb"
+    },
+    "openjdk-21-x": {
+        "version": "21.0.11",
+        "file": "openjdk-21-x_21.0.11_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openjdk-21-x_21.0.11_aarch64.deb"
+    },
+    "openjdk-21": {
+        "version": "21.0.11",
+        "file": "openjdk-21_21.0.11_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openjdk-21_21.0.11_aarch64.deb"
+    },
+    "openjpeg": {
+        "version": "2.5.4",
+        "file": "openjpeg_2.5.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openjpeg_2.5.4_aarch64.deb"
+    },
+    "openssh-sftp-server": {
+        "version": "10.3p1-1",
+        "file": "openssh-sftp-server_10.3p1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openssh-sftp-server_10.3p1-1_aarch64.deb"
+    },
+    "openssh": {
+        "version": "10.3p1-1",
+        "file": "openssh_10.3p1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openssh_10.3p1-1_aarch64.deb"
+    },
+    "openssl-tool": {
+        "version": "1%3a3.6.3",
+        "file": "openssl-tool_1%3a3.6.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openssl-tool_1%3a3.6.3_aarch64.deb"
+    },
+    "openssl": {
+        "version": "1%3a3.6.3",
+        "file": "openssl_1%3a3.6.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/openssl_1%3a3.6.3_aarch64.deb"
+    },
+    "opusfile": {
+        "version": "0.12-4",
+        "file": "opusfile_0.12-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/opusfile_0.12-4_aarch64.deb"
+    },
+    "pango": {
+        "version": "1.57.1",
+        "file": "pango_1.57.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/pango_1.57.1_aarch64.deb"
+    },
+    "patch": {
+        "version": "2.8-1",
+        "file": "patch_2.8-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/patch_2.8-1_aarch64.deb"
+    },
+    "patchelf": {
+        "version": "0.18.0-1",
+        "file": "patchelf_0.18.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/patchelf_0.18.0-1_aarch64.deb"
+    },
+    "pcre2": {
+        "version": "10.47",
+        "file": "pcre2_10.47_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/pcre2_10.47_aarch64.deb"
+    },
+    "perl": {
+        "version": "5.42.0",
+        "file": "perl_5.42.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/perl_5.42.0_aarch64.deb"
+    },
+    "pinentry": {
+        "version": "1.3.2-2",
+        "file": "pinentry_1.3.2-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/pinentry_1.3.2-2_aarch64.deb"
+    },
+    "pkg-config": {
+        "version": "0.29.2-3",
+        "file": "pkg-config_0.29.2-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/pkg-config_0.29.2-3_aarch64.deb"
+    },
+    "procps": {
+        "version": "3.3.17-6",
+        "file": "procps_3.3.17-6_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/procps_3.3.17-6_aarch64.deb"
+    },
+    "proot-distro": {
+        "version": "5.3.0",
+        "file": "proot-distro_5.3.0_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/proot-distro_5.3.0_all.deb"
+    },
+    "proot": {
+        "version": "5.1.107.80",
+        "file": "proot_5.1.107.80_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/proot_5.1.107.80_aarch64.deb"
+    },
+    "psmisc": {
+        "version": "23.7-1",
+        "file": "psmisc_23.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/psmisc_23.7-1_aarch64.deb"
+    },
+    "pulseaudio": {
+        "version": "17.0-3",
+        "file": "pulseaudio_17.0-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/pulseaudio_17.0-3_aarch64.deb"
+    },
+    "python-ensurepip-wheels": {
+        "version": "3.13.13-1",
+        "file": "python-ensurepip-wheels_3.13.13-1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-ensurepip-wheels_3.13.13-1_all.deb"
+    },
+    "python-kivy": {
+        "version": "2.3.1-2",
+        "file": "python-kivy_2.3.1-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-kivy_2.3.1-2_aarch64.deb"
+    },
+    "python-numpy-static": {
+        "version": "2.4.4",
+        "file": "python-numpy-static_2.4.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-numpy-static_2.4.4_aarch64.deb"
+    },
+    "python-numpy": {
+        "version": "2.4.4",
+        "file": "python-numpy_2.4.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-numpy_2.4.4_aarch64.deb"
+    },
+    "python-pandas": {
+        "version": "3.0.4-1",
+        "file": "python-pandas_3.0.4-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-pandas_3.0.4-1_aarch64.deb"
+    },
+    "python-pillow": {
+        "version": "12.2.0",
+        "file": "python-pillow_12.2.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-pillow_12.2.0_aarch64.deb"
+    },
+    "python-pip": {
+        "version": "26.1.2",
+        "file": "python-pip_26.1.2_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-pip_26.1.2_all.deb"
+    },
+    "python-pyarrow": {
+        "version": "24.0.0",
+        "file": "python-pyarrow_24.0.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-pyarrow_24.0.0_aarch64.deb"
+    },
+    "python-scipy": {
+        "version": "1%3a1.18.0-1",
+        "file": "python-scipy_1%3a1.18.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-scipy_1%3a1.18.0-1_aarch64.deb"
+    },
+    "python-torch": {
+        "version": "2.11.0",
+        "file": "python-torch_2.11.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python-torch_2.11.0_aarch64.deb"
+    },
+    "python": {
+        "version": "3.13.13-1",
+        "file": "python_3.13.13-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/python_3.13.13-1_aarch64.deb"
+    },
+    "qemu-common": {
+        "version": "1%3a10.2.1",
+        "file": "qemu-common_1%3a10.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/qemu-common_1%3a10.2.1_aarch64.deb"
+    },
+    "qemu-system-aarch64-headless": {
+        "version": "1%3a10.2.1",
+        "file": "qemu-system-aarch64-headless_1%3a10.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/qemu-system-aarch64-headless_1%3a10.2.1_aarch64.deb"
+    },
+    "qemu-system-i386-headless": {
+        "version": "1%3a10.2.1",
+        "file": "qemu-system-i386-headless_1%3a10.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/qemu-system-i386-headless_1%3a10.2.1_aarch64.deb"
+    },
+    "qemu-system-x86-64-headless": {
+        "version": "1%3a10.2.1",
+        "file": "qemu-system-x86-64-headless_1%3a10.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/qemu-system-x86-64-headless_1%3a10.2.1_aarch64.deb"
+    },
+    "qemu-utils": {
+        "version": "1%3a10.2.1",
+        "file": "qemu-utils_1%3a10.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/qemu-utils_1%3a10.2.1_aarch64.deb"
+    },
+    "readline": {
+        "version": "8.3.3",
+        "file": "readline_8.3.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/readline_8.3.3_aarch64.deb"
+    },
+    "resolv-conf": {
+        "version": "1.3",
+        "file": "resolv-conf_1.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/resolv-conf_1.3_aarch64.deb"
+    },
+    "rhash": {
+        "version": "1.4.6-1",
+        "file": "rhash_1.4.6-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/rhash_1.4.6-1_aarch64.deb"
+    },
+    "root-repo": {
+        "version": "2.4-4",
+        "file": "root-repo_2.4-4_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/root-repo_2.4-4_all.deb"
+    },
+    "rubberband": {
+        "version": "4.0.0-1",
+        "file": "rubberband_4.0.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/rubberband_4.0.0-1_aarch64.deb"
+    },
+    "rust-std-aarch64-linux-android": {
+        "version": "1.96.0",
+        "file": "rust-std-aarch64-linux-android_1.96.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/rust-std-aarch64-linux-android_1.96.0_aarch64.deb"
+    },
+    "rust": {
+        "version": "1.96.0",
+        "file": "rust_1.96.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/rust_1.96.0_aarch64.deb"
+    },
+    "sdl2-image": {
+        "version": "2.8.12",
+        "file": "sdl2-image_2.8.12_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/sdl2-image_2.8.12_aarch64.deb"
+    },
+    "sdl2-mixer": {
+        "version": "2.8.2",
+        "file": "sdl2-mixer_2.8.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/sdl2-mixer_2.8.2_aarch64.deb"
+    },
+    "sdl2-ttf": {
+        "version": "2.24.0-3",
+        "file": "sdl2-ttf_2.24.0-3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/sdl2-ttf_2.24.0-3_aarch64.deb"
+    },
+    "sdl2": {
+        "version": "2.32.10",
+        "file": "sdl2_2.32.10_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/sdl2_2.32.10_aarch64.deb"
+    },
+    "sed": {
+        "version": "4.9-2",
+        "file": "sed_4.9-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/sed_4.9-2_aarch64.deb"
+    },
+    "shared-mime-info": {
+        "version": "2.4-4",
+        "file": "shared-mime-info_2.4-4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/shared-mime-info_2.4-4_aarch64.deb"
+    },
+    "socat": {
+        "version": "1.8.1.1",
+        "file": "socat_1.8.1.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/socat_1.8.1.1_aarch64.deb"
+    },
+    "speexdsp": {
+        "version": "1.2.1-1",
+        "file": "speexdsp_1.2.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/speexdsp_1.2.1-1_aarch64.deb"
+    },
+    "svt-av1": {
+        "version": "4.1.0",
+        "file": "svt-av1_4.1.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/svt-av1_4.1.0_aarch64.deb"
+    },
+    "tar": {
+        "version": "1.35-2",
+        "file": "tar_1.35-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tar_1.35-2_aarch64.deb"
+    },
+    "termux-am": {
+        "version": "0.8.0-2",
+        "file": "termux-am_0.8.0-2_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-am_0.8.0-2_all.deb"
+    },
+    "termux-api": {
+        "version": "0.59.1",
+        "file": "termux-api_0.59.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-api_0.59.1_aarch64.deb"
+    },
+    "termux-auth": {
+        "version": "1.5.0-1",
+        "file": "termux-auth_1.5.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-auth_1.5.0-1_aarch64.deb"
+    },
+    "termux-exec": {
+        "version": "1.9",
+        "file": "termux-exec_1.9_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-exec_1.9_aarch64.deb"
+    },
+    "termux-keyring": {
+        "version": "3.15",
+        "file": "termux-keyring_3.15_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-keyring_3.15_all.deb"
+    },
+    "termux-licenses": {
+        "version": "2.1",
+        "file": "termux-licenses_2.1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-licenses_2.1_all.deb"
+    },
+    "termux-tools": {
+        "version": "3.0.9",
+        "file": "termux-tools_3.0.9_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-tools_3.0.9_aarch64.deb"
+    },
+    "termux-x11-nightly": {
+        "version": "1.03.01-5",
+        "file": "termux-x11-nightly_1.03.01-5_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/termux-x11-nightly_1.03.01-5_all.deb"
+    },
+    "thrift": {
+        "version": "0.23.0",
+        "file": "thrift_0.23.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/thrift_0.23.0_aarch64.deb"
+    },
+    "tigervnc": {
+        "version": "1.16.2",
+        "file": "tigervnc_1.16.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tigervnc_1.16.2_aarch64.deb"
+    },
+    "tree-sitter-bash": {
+        "version": "0.25.1-1",
+        "file": "tree-sitter-bash_0.25.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-bash_0.25.1-1_aarch64.deb"
+    },
+    "tree-sitter-c": {
+        "version": "0.24.2",
+        "file": "tree-sitter-c_0.24.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-c_0.24.2_aarch64.deb"
+    },
+    "tree-sitter-css": {
+        "version": "0.25.0-1",
+        "file": "tree-sitter-css_0.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-css_0.25.0-1_aarch64.deb"
+    },
+    "tree-sitter-go": {
+        "version": "0.25.0-1",
+        "file": "tree-sitter-go_0.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-go_0.25.0-1_aarch64.deb"
+    },
+    "tree-sitter-html": {
+        "version": "0.23.2-1",
+        "file": "tree-sitter-html_0.23.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-html_0.23.2-1_aarch64.deb"
+    },
+    "tree-sitter-java": {
+        "version": "0.23.5-1",
+        "file": "tree-sitter-java_0.23.5-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-java_0.23.5-1_aarch64.deb"
+    },
+    "tree-sitter-javascript": {
+        "version": "0.25.0-1",
+        "file": "tree-sitter-javascript_0.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-javascript_0.25.0-1_aarch64.deb"
+    },
+    "tree-sitter-json": {
+        "version": "0.24.8-1",
+        "file": "tree-sitter-json_0.24.8-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-json_0.24.8-1_aarch64.deb"
+    },
+    "tree-sitter-latex": {
+        "version": "0.6.0-1",
+        "file": "tree-sitter-latex_0.6.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-latex_0.6.0-1_aarch64.deb"
+    },
+    "tree-sitter-lua": {
+        "version": "0.5.0-1",
+        "file": "tree-sitter-lua_0.5.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-lua_0.5.0-1_aarch64.deb"
+    },
+    "tree-sitter-markdown": {
+        "version": "0.5.3-1",
+        "file": "tree-sitter-markdown_0.5.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-markdown_0.5.3-1_aarch64.deb"
+    },
+    "tree-sitter-parsers": {
+        "version": "0.26",
+        "file": "tree-sitter-parsers_0.26_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-parsers_0.26_all.deb"
+    },
+    "tree-sitter-python": {
+        "version": "0.25.0-1",
+        "file": "tree-sitter-python_0.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-python_0.25.0-1_aarch64.deb"
+    },
+    "tree-sitter-query": {
+        "version": "0.8.0-2",
+        "file": "tree-sitter-query_0.8.0-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-query_0.8.0-2_aarch64.deb"
+    },
+    "tree-sitter-regex": {
+        "version": "0.25.0-1",
+        "file": "tree-sitter-regex_0.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-regex_0.25.0-1_aarch64.deb"
+    },
+    "tree-sitter-rust": {
+        "version": "0.24.2-1",
+        "file": "tree-sitter-rust_0.24.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-rust_0.24.2-1_aarch64.deb"
+    },
+    "tree-sitter-sql": {
+        "version": "0.3.11-1",
+        "file": "tree-sitter-sql_0.3.11-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-sql_0.3.11-1_aarch64.deb"
+    },
+    "tree-sitter-toml": {
+        "version": "0.7.0-1",
+        "file": "tree-sitter-toml_0.7.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-toml_0.7.0-1_aarch64.deb"
+    },
+    "tree-sitter-vim": {
+        "version": "0.8.1-1",
+        "file": "tree-sitter-vim_0.8.1-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-vim_0.8.1-1_aarch64.deb"
+    },
+    "tree-sitter-vimdoc": {
+        "version": "4.1.0-2",
+        "file": "tree-sitter-vimdoc_4.1.0-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-vimdoc_4.1.0-2_aarch64.deb"
+    },
+    "tree-sitter-xml": {
+        "version": "0.7.0-1",
+        "file": "tree-sitter-xml_0.7.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-xml_0.7.0-1_aarch64.deb"
+    },
+    "tree-sitter-yaml": {
+        "version": "0.7.2-1",
+        "file": "tree-sitter-yaml_0.7.2-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter-yaml_0.7.2-1_aarch64.deb"
+    },
+    "tree-sitter": {
+        "version": "0.26.9",
+        "file": "tree-sitter_0.26.9_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tree-sitter_0.26.9_aarch64.deb"
+    },
+    "ttf-dejavu": {
+        "version": "2.37-8",
+        "file": "ttf-dejavu_2.37-8_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/ttf-dejavu_2.37-8_all.deb"
+    },
+    "tur-repo": {
+        "version": "1.0.1-1",
+        "file": "tur-repo_1.0.1-1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/tur-repo_1.0.1-1_all.deb"
+    },
+    "unzip": {
+        "version": "6.0-10",
+        "file": "unzip_6.0-10_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/unzip_6.0-10_aarch64.deb"
+    },
+    "usbutils": {
+        "version": "019",
+        "file": "usbutils_019_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/usbutils_019_aarch64.deb"
+    },
+    "utf8proc": {
+        "version": "2.11.3",
+        "file": "utf8proc_2.11.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/utf8proc_2.11.3_aarch64.deb"
+    },
+    "util-linux": {
+        "version": "2.42.1-2",
+        "file": "util-linux_2.42.1-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/util-linux_2.42.1-2_aarch64.deb"
+    },
+    "virglrenderer": {
+        "version": "1.3.0",
+        "file": "virglrenderer_1.3.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/virglrenderer_1.3.0_aarch64.deb"
+    },
+    "vulkan-icd": {
+        "version": "0.1",
+        "file": "vulkan-icd_0.1_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/vulkan-icd_0.1_all.deb"
+    },
+    "vulkan-loader-generic": {
+        "version": "1.4.354",
+        "file": "vulkan-loader-generic_1.4.354_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/vulkan-loader-generic_1.4.354_aarch64.deb"
+    },
+    "vulkan-loader": {
+        "version": "0.0.3",
+        "file": "vulkan-loader_0.0.3_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/vulkan-loader_0.0.3_all.deb"
+    },
+    "wget": {
+        "version": "1.25.0-1",
+        "file": "wget_1.25.0-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/wget_1.25.0-1_aarch64.deb"
+    },
+    "x11-repo": {
+        "version": "8.4-2",
+        "file": "x11-repo_8.4-2_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/x11-repo_8.4-2_all.deb"
+    },
+    "xclip": {
+        "version": "0.13-2",
+        "file": "xclip_0.13-2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xclip_0.13-2_aarch64.deb"
+    },
+    "xkeyboard-config": {
+        "version": "2.48",
+        "file": "xkeyboard-config_2.48_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xkeyboard-config_2.48_all.deb"
+    },
+    "xorg-font-util": {
+        "version": "1.4.2",
+        "file": "xorg-font-util_1.4.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-font-util_1.4.2_aarch64.deb"
+    },
+    "xorg-fonts-100dpi": {
+        "version": "1.0.4",
+        "file": "xorg-fonts-100dpi_1.0.4_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-100dpi_1.0.4_all.deb"
+    },
+    "xorg-fonts-75dpi": {
+        "version": "1.0.4",
+        "file": "xorg-fonts-75dpi_1.0.4_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-75dpi_1.0.4_all.deb"
+    },
+    "xorg-fonts-alias": {
+        "version": "1.0.6",
+        "file": "xorg-fonts-alias_1.0.6_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-alias_1.0.6_all.deb"
+    },
+    "xorg-fonts-cyrillic": {
+        "version": "1.0.4",
+        "file": "xorg-fonts-cyrillic_1.0.4_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-cyrillic_1.0.4_all.deb"
+    },
+    "xorg-fonts-encodings": {
+        "version": "1.1.0",
+        "file": "xorg-fonts-encodings_1.1.0_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-encodings_1.1.0_all.deb"
+    },
+    "xorg-fonts-misc": {
+        "version": "1.0.4",
+        "file": "xorg-fonts-misc_1.0.4_all.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-fonts-misc_1.0.4_all.deb"
+    },
+    "xorg-mkfontscale": {
+        "version": "1.2.4",
+        "file": "xorg-mkfontscale_1.2.4_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-mkfontscale_1.2.4_aarch64.deb"
+    },
+    "xorg-xauth": {
+        "version": "1.1.5",
+        "file": "xorg-xauth_1.1.5_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-xauth_1.1.5_aarch64.deb"
+    },
+    "xorg-xkbcomp": {
+        "version": "1.5.0",
+        "file": "xorg-xkbcomp_1.5.0_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-xkbcomp_1.5.0_aarch64.deb"
+    },
+    "xorg-xmessage": {
+        "version": "1.0.7-1",
+        "file": "xorg-xmessage_1.0.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xorg-xmessage_1.0.7-1_aarch64.deb"
+    },
+    "xsel": {
+        "version": "1.2.1",
+        "file": "xsel_1.2.1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xsel_1.2.1_aarch64.deb"
+    },
+    "xvidcore": {
+        "version": "1.3.7-1",
+        "file": "xvidcore_1.3.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xvidcore_1.3.7-1_aarch64.deb"
+    },
+    "xxhash": {
+        "version": "0.8.3-1",
+        "file": "xxhash_0.8.3-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xxhash_0.8.3-1_aarch64.deb"
+    },
+    "xz-utils": {
+        "version": "5.8.3",
+        "file": "xz-utils_5.8.3_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/xz-utils_5.8.3_aarch64.deb"
+    },
+    "zlib-static": {
+        "version": "1.3.2",
+        "file": "zlib-static_1.3.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/zlib-static_1.3.2_aarch64.deb"
+    },
+    "zlib": {
+        "version": "1.3.2",
+        "file": "zlib_1.3.2_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/zlib_1.3.2_aarch64.deb"
+    },
+    "zstd": {
+        "version": "1.5.7-1",
+        "file": "zstd_1.5.7-1_aarch64.deb",
+        "description": "Yerel Paket",
+        "url": "https://downloads.sourceforge.net/project/zedin-turkce-terminal/Paketler/zstd_1.5.7-1_aarch64.deb"
 }
-
